@@ -51,8 +51,7 @@ export default function Home() {
         </div>
         {locale == "English" ? (
           <div>
-            We believe in software that builds smalll things that can change the
-            world
+            We believe even simple software can change the world
           </div>
         ) : (
           <div>我们相信简单的软件也能改变世界</div>
